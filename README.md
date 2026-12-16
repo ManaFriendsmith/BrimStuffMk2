@@ -36,5 +36,6 @@ The assets derived from Factorio assets in this mod are:
 - sulfur ore entity and item (derived from uranium ore)
 - sulfur ore particle (derived from stone particle)
 - greenhouse entity and technology icon (derived from lab)
-- chemical plant entity (derived from old beacon)
+- burner chemical plant entity (derived from old beacon)
+- pipe connectors (derived from assembler pipe connectors)
 - panspermia meteorite entity and particle (derived from iron ore entity and particle)

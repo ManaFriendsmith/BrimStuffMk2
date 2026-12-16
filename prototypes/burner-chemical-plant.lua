@@ -33,6 +33,16 @@ local bcp_icon = {
 local bcp = util.table.deepcopy(data.raw["assembling-machine"]["chemical-plant"])
 local burner_pipes = table.deepcopy(require("__base__/prototypes/entity/assembler-pictures").assembler3pipepictures)
 
+burner_pipes.north =
+{
+    filename = "__BrimStuffMk2__/graphics/entity/burnerchem-pipe-north.png",
+    priority = "extra-high",
+    width = 71,
+    height = 38,
+    shift = util.by_pixel(-0.5, 11),
+    scale = 0.5
+}
+
 bcp.name = "basic-chemical-plant"
 bcp.order = "dz"
 bcp.icon = nil

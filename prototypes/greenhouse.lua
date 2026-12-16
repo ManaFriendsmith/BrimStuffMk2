@@ -8,6 +8,16 @@ end
 local gh = util.table.deepcopy(data.raw["assembling-machine"]["assembling-machine-2"])
 local green_pipes = table.deepcopy(require("__base__/prototypes/entity/assembler-pictures").assembler2pipepictures)
 
+green_pipes.north =
+{
+    filename = "__BrimStuffMk2__/graphics/entity/greenhouse-pipe-north.png",
+    priority = "extra-high",
+    width = 71,
+    height = 38,
+    shift = util.by_pixel(-0.5, 11),
+    scale = 0.5
+}
+
 gh.name = "brimstuff-greenhouse"
 gh.order = "ca"
 gh.icon = "__BrimStuffMk2__/graphics/icons/brimstuff-greenhouse.png"
