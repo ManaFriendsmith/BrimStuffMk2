@@ -167,7 +167,7 @@ data:extend({
         pick_sound = item_sounds.science_inventory_pickup,
         drop_sound = item_sounds.science_inventory_move,
         stack_size = 100,
-        fuel_category = "chemical",
+        fuel_categories = {"chemical"},
         fuel_value = "1MJ",
         default_import_location = "nauvis",
         weight = 1*kg
