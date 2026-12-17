@@ -14,7 +14,7 @@ green_pipes.north =
     priority = "extra-high",
     width = 71,
     height = 38,
-    shift = util.by_pixel(-0.5, 11),
+    shift = util.by_pixel(2.5, 13),
     scale = 0.5
 }
 
