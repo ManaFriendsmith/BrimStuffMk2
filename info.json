@@ -5,7 +5,7 @@
   "author": "planetfall",
   "homepage": "",
   "source": "https://github.com/ManaFriendsmith/BrimStuffMk2",
-  "description": "More Materials: Sulfur, rubber, chemical waste and more.",
+  "description": "Reworks sulfur, adds rubber and chemical stuffs. Part of the More Materials series.",
   "factorio_version": "2.1",
   "dependencies": [
     "base >= 2.1",
