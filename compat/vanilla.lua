@@ -196,7 +196,7 @@ if misc.difficulty == 3 then
     end
     tm.AddPrerequisite("fast-inserter", "rubber")
 
-    if not mods["space-age"] then
+    if (not mods["space-age"]) and mods["LunarLandings"] then
         rm.AddIngredient("stack-inserter", "differential-girdlespring", 2)
     end
 
